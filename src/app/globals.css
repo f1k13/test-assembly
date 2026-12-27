@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+:root {
+  --background: #141618;
+  --foreground: #f2f3ed;
+  --card: #1c1f21;
+  --card-foreground: #f2f3ed;
+  --popover: #1c1f21;
+  --popover-foreground: #f2f3ed;
+  --primary: #c0ee78;
+  --primary-foreground: #202a16;
+  --secondary: #293124;
+  --secondary-foreground: #c6e8a4;
+  --muted: #17191b;
+  --muted-foreground: #818a84;
+  --accent: #293124;
+  --accent-foreground: #c6e8a4;
+  --destructive: #f0a09b;
+  --border: #343a36;
+  --input: #343a36;
+  --ring: #c0ee78;
+  --assembly-bg: #141618;
+  --assembly-bar: #191b1d;
+  --assembly-panel: #1c1f21;
+  --assembly-inset: #17191b;
+  --assembly-fg: #f2f3ed;
+  --assembly-muted: #a3aaa5;
+  --assembly-dim: #818a84;
+  --assembly-edge: #343a36;
+  --assembly-edge-strong: #444d45;
+  --assembly-lime: #c0ee78;
+  --assembly-button: #c0ee78;
+  --assembly-button-text: #202a16;
+  --assembly-tint: #293124;
+  --assembly-tint-text: #c6e8a4;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-ibm-plex-sans);
+  --font-display: var(--font-manrope);
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+}
+html { @apply min-h-full font-sans; }
+body { @apply min-h-screen bg-background text-foreground antialiased; }
+::selection { background: var(--assembly-button); color: var(--assembly-button-text); }
