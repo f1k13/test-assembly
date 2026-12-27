@@ -1,0 +1,5 @@
+.env*
+*.tsbuildinfo
+*.zip
+design.html
+next-env.d.ts
